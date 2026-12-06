@@ -1,0 +1,2599 @@
+[
+    {
+        "location_id": 3,
+        "location": "NMA - Nima",
+        "sensor_id": 5,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 3,
+        "location": "NMA - Nima",
+        "sensor_id": 6,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 4,
+        "location": "NMT - Nima",
+        "sensor_id": 8,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 4,
+        "location": "NMT - Nima",
+        "sensor_id": 7,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 5,
+        "location": "JTA - Jamestown",
+        "sensor_id": 10,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 5,
+        "location": "JTA - Jamestown",
+        "sensor_id": 9,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 6,
+        "location": "ADT - Asylum Down",
+        "sensor_id": 12,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 6,
+        "location": "ADT - Asylum Down",
+        "sensor_id": 11,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 7,
+        "location": "ADEPA - Asylum Down",
+        "sensor_id": 14,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 7,
+        "location": "ADEPA - Asylum Down",
+        "sensor_id": 13,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 8,
+        "location": "ADA - Asylum Down",
+        "sensor_id": 15,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 8,
+        "location": "ADA - Asylum Down",
+        "sensor_id": 16,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 9,
+        "location": "ELC - East Legon",
+        "sensor_id": 17,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 9,
+        "location": "ELC - East Legon",
+        "sensor_id": 18,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 10,
+        "location": "ELT - East Legon",
+        "sensor_id": 20,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 10,
+        "location": "ELT - East Legon",
+        "sensor_id": 19,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 11,
+        "location": "ELA - East Legon",
+        "sensor_id": 22,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 11,
+        "location": "ELA - East Legon",
+        "sensor_id": 21,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 12,
+        "location": "SPARTAN - IIT Kanpur",
+        "sensor_id": 23,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 13,
+        "location": "Delhi Technological University, Delhi - CPCB",
+        "sensor_id": 13864,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 14,
+        "location": "SPARTAN - CITEDEF",
+        "sensor_id": 25,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 15,
+        "location": "IGI Airport",
+        "sensor_id": 26,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 15,
+        "location": "IGI Airport",
+        "sensor_id": 30,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 16,
+        "location": "Civil Lines",
+        "sensor_id": 31,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 16,
+        "location": "Civil Lines",
+        "sensor_id": 34,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 17,
+        "location": "R K Puram, Delhi - DPCC",
+        "sensor_id": 12234787,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 17,
+        "location": "R K Puram, Delhi - DPCC",
+        "sensor_id": 12234786,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 17,
+        "location": "R K Puram, Delhi - DPCC",
+        "sensor_id": 399,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 17,
+        "location": "R K Puram, Delhi - DPCC",
+        "sensor_id": 35,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 18,
+        "location": "SPARTAN - Vietnam Acad. Sci.",
+        "sensor_id": 37,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 19,
+        "location": "MNB",
+        "sensor_id": 5139,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 19,
+        "location": "MNB",
+        "sensor_id": 5138,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 21,
+        "location": "Beijing US Embassy",
+        "sensor_id": 40,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 22,
+        "location": "SPARTAN - Dhaka University",
+        "sensor_id": 41,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 23,
+        "location": "Amgalan",
+        "sensor_id": 5183,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 23,
+        "location": "Amgalan",
+        "sensor_id": 42,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 24,
+        "location": "SPARTAN - NUS",
+        "sensor_id": 43,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 25,
+        "location": "Parque O'Higgins",
+        "sensor_id": 1047,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 25,
+        "location": "Parque O'Higgins",
+        "sensor_id": 1044,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 26,
+        "location": "Inpesca",
+        "sensor_id": 45,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 26,
+        "location": "Inpesca",
+        "sensor_id": 35374,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 27,
+        "location": "Concón",
+        "sensor_id": 28735,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 27,
+        "location": "Concón",
+        "sensor_id": 35661,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 28,
+        "location": "Ursynów",
+        "sensor_id": 47,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 28,
+        "location": "Ursynów",
+        "sensor_id": 5003,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 30,
+        "location": "100 ail",
+        "sensor_id": 49,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 31,
+        "location": "Wekerom-Riemterdijk",
+        "sensor_id": 50,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 31,
+        "location": "Wekerom-Riemterdijk",
+        "sensor_id": 4650,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 32,
+        "location": "SPARTAN - Tsinghua University",
+        "sensor_id": 51,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 33,
+        "location": "Zaanstad-Hemkade",
+        "sensor_id": 4612,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 34,
+        "location": "SPARTAN - Weizmann Institute",
+        "sensor_id": 53,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 39,
+        "location": "Gobernación",
+        "sensor_id": 87,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 41,
+        "location": "Groningen-Europaweg",
+        "sensor_id": 61,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 41,
+        "location": "Groningen-Europaweg",
+        "sensor_id": 4216,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 42,
+        "location": "SPARTAN - Ilorin University",
+        "sensor_id": 62,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 43,
+        "location": "Konarskiego",
+        "sensor_id": 4985,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 43,
+        "location": "Konarskiego",
+        "sensor_id": 63,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 44,
+        "location": "Heerlen-Jamboreepad",
+        "sensor_id": 4202,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 44,
+        "location": "Heerlen-Jamboreepad",
+        "sensor_id": 4198,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 45,
+        "location": "Puente Alto",
+        "sensor_id": 4533,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 45,
+        "location": "Puente Alto",
+        "sensor_id": 4099,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 46,
+        "location": "Bukhiin urguu",
+        "sensor_id": 1464,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 46,
+        "location": "Bukhiin urguu",
+        "sensor_id": 1446,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 47,
+        "location": "Valparaiso",
+        "sensor_id": 9217,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 47,
+        "location": "Valparaiso",
+        "sensor_id": 67,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 48,
+        "location": "Baruun 4 zam",
+        "sensor_id": 69,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 48,
+        "location": "Baruun 4 zam",
+        "sensor_id": 1460,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 49,
+        "location": "Phahol Yothin Rd., Khet Chatuchak",
+        "sensor_id": 70,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 50,
+        "location": "Punjabi Bagh, Delhi - DPCC",
+        "sensor_id": 12234796,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 50,
+        "location": "Punjabi Bagh, Delhi - DPCC",
+        "sensor_id": 12234795,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 50,
+        "location": "Punjabi Bagh, Delhi - DPCC",
+        "sensor_id": 395,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 50,
+        "location": "Punjabi Bagh, Delhi - DPCC",
+        "sensor_id": 396,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 51,
+        "location": "Wieringerwerf-Medemblikkerweg",
+        "sensor_id": 4158,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 51,
+        "location": "Wieringerwerf-Medemblikkerweg",
+        "sensor_id": 4154,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 52,
+        "location": "Rotterdam-Oost Sidelinge A13",
+        "sensor_id": 4300,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 52,
+        "location": "Rotterdam-Oost Sidelinge A13",
+        "sensor_id": 73,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 53,
+        "location": "Shenyang",
+        "sensor_id": 5079217,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 54,
+        "location": "Talagante",
+        "sensor_id": 3013,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 54,
+        "location": "Talagante",
+        "sensor_id": 76,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 55,
+        "location": "Utrecht-Kardinaal de Jongweg",
+        "sensor_id": 77,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 55,
+        "location": "Utrecht-Kardinaal de Jongweg",
+        "sensor_id": 4118,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 57,
+        "location": "Khlong Nueng, Khlong Luang",
+        "sensor_id": 83,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 58,
+        "location": "Zegveld-Oude Meije",
+        "sensor_id": 4355,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 59,
+        "location": "Nisekh",
+        "sensor_id": 1511,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 59,
+        "location": "Nisekh",
+        "sensor_id": 1507,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 63,
+        "location": "Philippine-Stelleweg",
+        "sensor_id": 91,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 65,
+        "location": "Punteras",
+        "sensor_id": 95,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 65,
+        "location": "Punteras",
+        "sensor_id": 1379,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 66,
+        "location": "Bang Khun Thian, Chom Thong",
+        "sensor_id": 97,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 67,
+        "location": "Ventanas",
+        "sensor_id": 104,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 67,
+        "location": "Ventanas",
+        "sensor_id": 100,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 68,
+        "location": "Cerro Merquín",
+        "sensor_id": 105,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 68,
+        "location": "Cerro Merquín",
+        "sensor_id": 5294,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 69,
+        "location": "Kingston College",
+        "sensor_id": 5187,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 69,
+        "location": "Kingston College",
+        "sensor_id": 106,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 71,
+        "location": "Biest Houtakker-Biestsestraat",
+        "sensor_id": 4610,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 71,
+        "location": "Biest Houtakker-Biestsestraat",
+        "sensor_id": 4196,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 72,
+        "location": "Curicó",
+        "sensor_id": 110,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 72,
+        "location": "Curicó",
+        "sensor_id": 3538,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 73,
+        "location": "Coyhaique II",
+        "sensor_id": 1738,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 73,
+        "location": "Coyhaique II",
+        "sensor_id": 3511,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 74,
+        "location": "Leiden-Willem de Zwijgerlaan",
+        "sensor_id": 112,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 76,
+        "location": "De Zilk-Vogelaarsdreef",
+        "sensor_id": 4537,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 76,
+        "location": "De Zilk-Vogelaarsdreef",
+        "sensor_id": 115,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 77,
+        "location": "Hoek v. Holland-Berghaven",
+        "sensor_id": 4219,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 77,
+        "location": "Hoek v. Holland-Berghaven",
+        "sensor_id": 4221,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 79,
+        "location": "Hilversum-J. Gerardtsweg",
+        "sensor_id": 118,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 79,
+        "location": "Hilversum-J. Gerardtsweg",
+        "sensor_id": 4621,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 80,
+        "location": "Amsterdam-Van Diemenstraat",
+        "sensor_id": 119,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 80,
+        "location": "Amsterdam-Van Diemenstraat",
+        "sensor_id": 4235,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 81,
+        "location": "Coronel Norte",
+        "sensor_id": 5410,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 82,
+        "location": "Haarlem-Schipholweg",
+        "sensor_id": 121,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 85,
+        "location": "Hellendoorn-Luttenbergerweg",
+        "sensor_id": 17385542,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 85,
+        "location": "Hellendoorn-Luttenbergerweg",
+        "sensor_id": 132,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 86,
+        "location": "De Rips-Blaarpeelweg",
+        "sensor_id": 133,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 87,
+        "location": "De Rips-Klotterpeellaan",
+        "sensor_id": 134,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 90,
+        "location": "Misheel expo",
+        "sensor_id": 143,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 93,
+        "location": "Nijmegen-Graafseweg",
+        "sensor_id": 4212,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 93,
+        "location": "Nijmegen-Graafseweg",
+        "sensor_id": 4224,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 94,
+        "location": "Din Daeng, Din Daeng",
+        "sensor_id": 153,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 95,
+        "location": "Amsterdam-Vondelpark",
+        "sensor_id": 4383,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 95,
+        "location": "Amsterdam-Vondelpark",
+        "sensor_id": 4390,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 96,
+        "location": "Wijk aan Zee-Burgemeester Rothestraat",
+        "sensor_id": 4290,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 96,
+        "location": "Wijk aan Zee-Burgemeester Rothestraat",
+        "sensor_id": 4367,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 97,
+        "location": "IJmuiden-Kanaaldijk",
+        "sensor_id": 4541,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 97,
+        "location": "IJmuiden-Kanaaldijk",
+        "sensor_id": 4565,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 98,
+        "location": "Amsterdam-Westerpark",
+        "sensor_id": 4700,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 98,
+        "location": "Amsterdam-Westerpark",
+        "sensor_id": 4344,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 99,
+        "location": "Maastricht-A2 Kasteel Hillenraadweg",
+        "sensor_id": 161,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 100,
+        "location": "Badhoevedorp-Sloterweg",
+        "sensor_id": 4147,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 100,
+        "location": "Badhoevedorp-Sloterweg",
+        "sensor_id": 4231,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 101,
+        "location": "Amsterdam-Hoogtij",
+        "sensor_id": 4112,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 101,
+        "location": "Amsterdam-Hoogtij",
+        "sensor_id": 4687,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 102,
+        "location": "Amsterdam-Einsteinweg",
+        "sensor_id": 4215,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 102,
+        "location": "Amsterdam-Einsteinweg",
+        "sensor_id": 4369,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 316,
+        "location": "YPT Campbell Ranch",
+        "sensor_id": 530,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 317,
+        "location": "Las Vegas Paiute",
+        "sensor_id": 536,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 317,
+        "location": "Las Vegas Paiute",
+        "sensor_id": 532,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 318,
+        "location": "Texarkana New Boston",
+        "sensor_id": 534,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 320,
+        "location": "Cortina Rancheria",
+        "sensor_id": 537,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 321,
+        "location": "Temple Georgia C1045",
+        "sensor_id": 2071342,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 323,
+        "location": "Loncura",
+        "sensor_id": 549,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 326,
+        "location": "Jackson NCORE",
+        "sensor_id": 30082,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 326,
+        "location": "Jackson NCORE",
+        "sensor_id": 553,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 327,
+        "location": "CasaBlanca",
+        "sensor_id": 554,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 330,
+        "location": "North Provo",
+        "sensor_id": 560,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 330,
+        "location": "North Provo",
+        "sensor_id": 3721,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 331,
+        "location": "Lindon",
+        "sensor_id": 561,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 331,
+        "location": "Lindon",
+        "sensor_id": 2654,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 332,
+        "location": "QUILICURA ",
+        "sensor_id": 572,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 332,
+        "location": "QUILICURA ",
+        "sensor_id": 571,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 333,
+        "location": "QUILICURA ",
+        "sensor_id": 573,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 333,
+        "location": "QUILICURA ",
+        "sensor_id": 574,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 334,
+        "location": "Miami Fire Station #",
+        "sensor_id": 575,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 334,
+        "location": "Miami Fire Station #",
+        "sensor_id": 2917253,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 335,
+        "location": "Homestead Fire Stati",
+        "sensor_id": 576,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 336,
+        "location": "Earlwood",
+        "sensor_id": 4883,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 336,
+        "location": "Earlwood",
+        "sensor_id": 21607,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 337,
+        "location": "Birmingham Tyburn",
+        "sensor_id": 4895,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 337,
+        "location": "Birmingham Tyburn",
+        "sensor_id": 4894,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 338,
+        "location": "Estación Hospital Ge",
+        "sensor_id": 581,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 338,
+        "location": "Estación Hospital Ge",
+        "sensor_id": 3756,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 339,
+        "location": "Waco C1037",
+        "sensor_id": 582,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 341,
+        "location": "St. Marks Wildlife R",
+        "sensor_id": 586,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 342,
+        "location": "Lancaster",
+        "sensor_id": 588,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 344,
+        "location": "Sunrise Acres",
+        "sensor_id": 3050,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 344,
+        "location": "Sunrise Acres",
+        "sensor_id": 3051,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 345,
+        "location": "Cataño 40",
+        "sensor_id": 592,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 345,
+        "location": "Cataño 40",
+        "sensor_id": 8648,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 346,
+        "location": "MD University, Rohtak - HSPCB",
+        "sensor_id": 14306,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 346,
+        "location": "MD University, Rohtak - HSPCB",
+        "sensor_id": 13545,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 348,
+        "location": "Santa Fe",
+        "sensor_id": 5079222,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 348,
+        "location": "Santa Fe",
+        "sensor_id": 5079223,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 350,
+        "location": "Daniel South",
+        "sensor_id": 28469,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 352,
+        "location": "Minneapolis - Pacifi",
+        "sensor_id": 602,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 352,
+        "location": "Minneapolis - Pacifi",
+        "sensor_id": 11710972,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 353,
+        "location": "Minneapolis - Lowry",
+        "sensor_id": 15786989,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 353,
+        "location": "Minneapolis - Lowry",
+        "sensor_id": 603,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 354,
+        "location": "Lalbagh, DN Park",
+        "sensor_id": 14362,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 355,
+        "location": "Prospect",
+        "sensor_id": 4799,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 355,
+        "location": "Prospect",
+        "sensor_id": 21600,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 356,
+        "location": "Bocatoma",
+        "sensor_id": 23053,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 356,
+        "location": "Bocatoma",
+        "sensor_id": 609,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 358,
+        "location": "Albemarle HS",
+        "sensor_id": 611,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 359,
+        "location": "Estación Bomberos",
+        "sensor_id": 615,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 359,
+        "location": "Estación Bomberos",
+        "sensor_id": 3780,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 360,
+        "location": "Patricia McInnes",
+        "sensor_id": 616,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 361,
+        "location": "Tonawanda II",
+        "sensor_id": 617,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 362,
+        "location": "Chicopee",
+        "sensor_id": 25702,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 364,
+        "location": "Colegio Pedro Vergara Keller",
+        "sensor_id": 620,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 364,
+        "location": "Colegio Pedro Vergara Keller",
+        "sensor_id": 621,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 365,
+        "location": "Hamshire C64",
+        "sensor_id": 622,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 366,
+        "location": "Shuttlesworth",
+        "sensor_id": 625,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 366,
+        "location": "Shuttlesworth",
+        "sensor_id": 624,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 373,
+        "location": "Red Bluff - Walnut o",
+        "sensor_id": 651,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 373,
+        "location": "Red Bluff - Walnut o",
+        "sensor_id": 6844520,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 374,
+        "location": "Porthill",
+        "sensor_id": 652,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 376,
+        "location": "Estación Nativitas",
+        "sensor_id": 3753,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 377,
+        "location": "Sur",
+        "sensor_id": 660,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 377,
+        "location": "Sur",
+        "sensor_id": 9194,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 378,
+        "location": "Alandur Bus Depot",
+        "sensor_id": 14304,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 379,
+        "location": "Mt Hall",
+        "sensor_id": 662,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 381,
+        "location": "Rockland Cty",
+        "sensor_id": 689,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 382,
+        "location": "Elk Island",
+        "sensor_id": 669,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 383,
+        "location": "Malta",
+        "sensor_id": 940,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 383,
+        "location": "Malta",
+        "sensor_id": 670,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 384,
+        "location": "CCNY",
+        "sensor_id": 673,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 385,
+        "location": "Newburgh",
+        "sensor_id": 672,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 388,
+        "location": "Lota rural",
+        "sensor_id": 236296,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 388,
+        "location": "Lota rural",
+        "sensor_id": 691,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 389,
+        "location": "Sidney Oil Field",
+        "sensor_id": 878,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 389,
+        "location": "Sidney Oil Field",
+        "sensor_id": 679,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 390,
+        "location": "RED DEER RIVERSIDE D",
+        "sensor_id": 680,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 589,
+        "location": "Regina",
+        "sensor_id": 1038,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 589,
+        "location": "Regina",
+        "sensor_id": 25567,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 592,
+        "location": "Albion Park Sth",
+        "sensor_id": 1688,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 592,
+        "location": "Albion Park Sth",
+        "sensor_id": 21588,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 593,
+        "location": "Newcastle",
+        "sensor_id": 4909,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 593,
+        "location": "Newcastle",
+        "sensor_id": 21583,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 594,
+        "location": "BTM Layout, Bengaluru - KSPCB",
+        "sensor_id": 13836,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 595,
+        "location": "SETRPC Mauriceville",
+        "sensor_id": 5077685,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 596,
+        "location": "Utica",
+        "sensor_id": 1050,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 598,
+        "location": "Youngstown - Laird A",
+        "sensor_id": 1052,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 602,
+        "location": "Chullora",
+        "sensor_id": 21605,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 602,
+        "location": "Chullora",
+        "sensor_id": 5064,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 603,
+        "location": "Yuma Supersite",
+        "sensor_id": 1057,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 603,
+        "location": "Yuma Supersite",
+        "sensor_id": 1074,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 604,
+        "location": "Hayden",
+        "sensor_id": 1058,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 605,
+        "location": "Phoenix JLG Supersit",
+        "sensor_id": 1065,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 605,
+        "location": "Phoenix JLG Supersit",
+        "sensor_id": 1064,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 607,
+        "location": "Rillito",
+        "sensor_id": 1063,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 608,
+        "location": "Ajo",
+        "sensor_id": 1066,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 609,
+        "location": "Douglas Red Cross",
+        "sensor_id": 1067,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 609,
+        "location": "Douglas Red Cross",
+        "sensor_id": 1068,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 612,
+        "location": "840MMAZ10002",
+        "sensor_id": 12719381,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 613,
+        "location": "Miami Golf Course",
+        "sensor_id": 1073,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 614,
+        "location": "Bullhead City",
+        "sensor_id": 1075,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 616,
+        "location": "Nogales Post Office",
+        "sensor_id": 1079,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 616,
+        "location": "Nogales Post Office",
+        "sensor_id": 1083,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 617,
+        "location": "Paul Spur Chemical L",
+        "sensor_id": 1080,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 619,
+        "location": "Bang Sao Thong, Bang Sao Thong",
+        "sensor_id": 1090,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 620,
+        "location": "Huasco Sivica",
+        "sensor_id": 1091,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 622,
+        "location": "Colfax",
+        "sensor_id": 1094,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 624,
+        "location": "Rochester",
+        "sensor_id": 1096,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 625,
+        "location": "Manhattan/IS143",
+        "sensor_id": 1097,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 626,
+        "location": "Bronx - IS52",
+        "sensor_id": 1102,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 626,
+        "location": "Bronx - IS52",
+        "sensor_id": 1099,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 627,
+        "location": "Woodland",
+        "sensor_id": 1100,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 628,
+        "location": "Maspeth",
+        "sensor_id": 1103,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 631,
+        "location": "Queens",
+        "sensor_id": 1152,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 632,
+        "location": "LAWRENCE",
+        "sensor_id": 1107,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 633,
+        "location": "Whiteface Mtn",
+        "sensor_id": 25987,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 634,
+        "location": "White Plains",
+        "sensor_id": 1109,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 635,
+        "location": "Vacaville",
+        "sensor_id": 1114,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 637,
+        "location": "ATHENS",
+        "sensor_id": 1113,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 638,
+        "location": "Pinehurst",
+        "sensor_id": 1870,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 638,
+        "location": "Pinehurst",
+        "sensor_id": 1116,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 639,
+        "location": "HVILLE",
+        "sensor_id": 1117,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 640,
+        "location": "Clarksville",
+        "sensor_id": 1118,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 642,
+        "location": "PS 19",
+        "sensor_id": 1121,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 643,
+        "location": "Chester BAM",
+        "sensor_id": 1122,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 645,
+        "location": "E Syracuse",
+        "sensor_id": 5077732,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 646,
+        "location": "Pinnacle State Park",
+        "sensor_id": 1127,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 647,
+        "location": "Holtsville",
+        "sensor_id": 1156,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 648,
+        "location": "Bklyn - PS 314",
+        "sensor_id": 1128,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 650,
+        "location": "Tahoe City",
+        "sensor_id": 1130,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 863,
+        "location": "Noen Phra, Mueang",
+        "sensor_id": 1550,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 866,
+        "location": "Modesto - 14th Stree",
+        "sensor_id": 1561,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 866,
+        "location": "Modesto - 14th Stree",
+        "sensor_id": 1562,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 867,
+        "location": "Paso Robles - Santa",
+        "sensor_id": 1564,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 868,
+        "location": "Allen Park",
+        "sensor_id": 2063,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 868,
+        "location": "Allen Park",
+        "sensor_id": 1299960,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 869,
+        "location": "V_VIEW",
+        "sensor_id": 15571,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 870,
+        "location": "McCall",
+        "sensor_id": 1572,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 871,
+        "location": "Santa Barbara",
+        "sensor_id": 19805,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 871,
+        "location": "Santa Barbara",
+        "sensor_id": 19806,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 872,
+        "location": "Chalmette Vista",
+        "sensor_id": 1575,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 874,
+        "location": "Yuba City",
+        "sensor_id": 1581,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 874,
+        "location": "Yuba City",
+        "sensor_id": 1582,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 875,
+        "location": "Roseville - N.Sunris",
+        "sensor_id": 1583,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 875,
+        "location": "Roseville - N.Sunris",
+        "sensor_id": 1584,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 876,
+        "location": "Santa Maria - Broadw",
+        "sensor_id": 1590,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 876,
+        "location": "Santa Maria - Broadw",
+        "sensor_id": 1591,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 877,
+        "location": "Visalia - N. Church",
+        "sensor_id": 1595,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 877,
+        "location": "Visalia - N. Church",
+        "sensor_id": 1594,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 878,
+        "location": "Davis - UCD Campus",
+        "sensor_id": 1598,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 880,
+        "location": "Rutland",
+        "sensor_id": 3258219,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 880,
+        "location": "Rutland",
+        "sensor_id": 3977,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 881,
+        "location": "Greenville-ESC",
+        "sensor_id": 2079,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 881,
+        "location": "Greenville-ESC",
+        "sensor_id": 2080,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 882,
+        "location": "Calexico - Ethel Str",
+        "sensor_id": 1607,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 882,
+        "location": "Calexico - Ethel Str",
+        "sensor_id": 1606,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 884,
+        "location": "PUBLIC HEALTH 4",
+        "sensor_id": 1609,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 887,
+        "location": "Bakersfield - Califo",
+        "sensor_id": 1613,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 888,
+        "location": "Mojave - 923 Poole S",
+        "sensor_id": 1617,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 888,
+        "location": "Mojave - 923 Poole S",
+        "sensor_id": 1618,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 890,
+        "location": "Chico -  East",
+        "sensor_id": 1623,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 890,
+        "location": "Chico -  East",
+        "sensor_id": 1624,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 891,
+        "location": "South Lake Tahoe - S",
+        "sensor_id": 1625,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 892,
+        "location": "Gridley",
+        "sensor_id": 5077600,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 893,
+        "location": "Willows-Colusa",
+        "sensor_id": 1630,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 893,
+        "location": "Willows-Colusa",
+        "sensor_id": 1629,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 894,
+        "location": "PUBLIC HEALTH",
+        "sensor_id": 1652,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 895,
+        "location": "Fresno - Garland",
+        "sensor_id": 1638,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 895,
+        "location": "Fresno - Garland",
+        "sensor_id": 1639,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 896,
+        "location": "Paradise Theater",
+        "sensor_id": 1633,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 898,
+        "location": "Yosemite Village - V",
+        "sensor_id": 1641,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 898,
+        "location": "Yosemite Village - V",
+        "sensor_id": 1640,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 900,
+        "location": "Colusa - Sunrise Blv",
+        "sensor_id": 1646,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 900,
+        "location": "Colusa - Sunrise Blv",
+        "sensor_id": 1645,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 901,
+        "location": "Oildale - 3311 Manor",
+        "sensor_id": 19782,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 906,
+        "location": "Residence for Dept. of Mineral Resources",
+        "sensor_id": 3837,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 906,
+        "location": "Residence for Dept. of Mineral Resources",
+        "sensor_id": 1304207,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 907,
+        "location": "Port Huron",
+        "sensor_id": 1658,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 908,
+        "location": "Viking Lake State Pa",
+        "sensor_id": 5077616,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 909,
+        "location": "Progreso",
+        "sensor_id": 1687,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 909,
+        "location": "Progreso",
+        "sensor_id": 9190,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 910,
+        "location": "Victoria Memorial - WBSPCB",
+        "sensor_id": 13556,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 910,
+        "location": "Victoria Memorial - WBSPCB",
+        "sensor_id": 1669,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 911,
+        "location": "Bargo",
+        "sensor_id": 20667,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 911,
+        "location": "Bargo",
+        "sensor_id": 5204,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 912,
+        "location": "Randwick",
+        "sensor_id": 20392,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 912,
+        "location": "Randwick",
+        "sensor_id": 5021,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 913,
+        "location": "Richmond",
+        "sensor_id": 5110,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 913,
+        "location": "Richmond",
+        "sensor_id": 5111,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 914,
+        "location": "Wallsend",
+        "sensor_id": 4964,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 914,
+        "location": "Wallsend",
+        "sensor_id": 4965,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 915,
+        "location": "Wollongong",
+        "sensor_id": 5042,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 915,
+        "location": "Wollongong",
+        "sensor_id": 5043,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 916,
+        "location": "Wyong",
+        "sensor_id": 5061,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 916,
+        "location": "Wyong",
+        "sensor_id": 5062,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 917,
+        "location": "Bremerton-Spruce Ave",
+        "sensor_id": 1683,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 918,
+        "location": "Tultitlán",
+        "sensor_id": 2863,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 919,
+        "location": "St. Lukes Meridian",
+        "sensor_id": 3131,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 919,
+        "location": "St. Lukes Meridian",
+        "sensor_id": 12817151,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 920,
+        "location": "POMPANO_BEACH",
+        "sensor_id": 28229,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 922,
+        "location": "Bonner Lake",
+        "sensor_id": 10420321,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 923,
+        "location": "West Duluth",
+        "sensor_id": 1692,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 924,
+        "location": "Rahway PM",
+        "sensor_id": 1693,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1106,
+        "location": "Holland",
+        "sensor_id": 24918,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1107,
+        "location": "Jean",
+        "sensor_id": 1990,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1107,
+        "location": "Jean",
+        "sensor_id": 1988,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1108,
+        "location": "HICKORY",
+        "sensor_id": 1986,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1109,
+        "location": "Hershey",
+        "sensor_id": 9367087,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1110,
+        "location": "HERNANDO",
+        "sensor_id": 1989,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1112,
+        "location": "HAZ2",
+        "sensor_id": 1993,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1113,
+        "location": "HATTIEAVEN",
+        "sensor_id": 26150,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1113,
+        "location": "HATTIEAVEN",
+        "sensor_id": 1995,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1114,
+        "location": "Harrington Beach",
+        "sensor_id": 1999,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1116,
+        "location": "Harrisburg",
+        "sensor_id": 2002,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1117,
+        "location": "Jenkins Avenue",
+        "sensor_id": 2008,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1120,
+        "location": "HAMPTON - NASA",
+        "sensor_id": 1897152,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1120,
+        "location": "HAMPTON - NASA",
+        "sensor_id": 2009,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1121,
+        "location": "Jerome Mack",
+        "sensor_id": 20265,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1121,
+        "location": "Jerome Mack",
+        "sensor_id": 14016,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1123,
+        "location": "46th and Farnam",
+        "sensor_id": 2019,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1124,
+        "location": "Joe Neal",
+        "sensor_id": 2023,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1124,
+        "location": "Joe Neal",
+        "sensor_id": 14018,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1126,
+        "location": "John A. Chesnut Sr.",
+        "sensor_id": 2025,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1128,
+        "location": "John Day Dayton St",
+        "sensor_id": 2027,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1130,
+        "location": "ADEQ-DSR",
+        "sensor_id": 2029,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1132,
+        "location": "Gwinnett Tech",
+        "sensor_id": 24301,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1132,
+        "location": "Gwinnett Tech",
+        "sensor_id": 2032,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1134,
+        "location": "Hospital General de México",
+        "sensor_id": 2038,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1134,
+        "location": "Hospital General de México",
+        "sensor_id": 2034,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1137,
+        "location": "Houston East C1",
+        "sensor_id": 2040,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1138,
+        "location": "Houston Firehall",
+        "sensor_id": 1338211,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1138,
+        "location": "Houston Firehall",
+        "sensor_id": 2042,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1140,
+        "location": "Houston North Waysid",
+        "sensor_id": 2071331,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1141,
+        "location": "Howard #3",
+        "sensor_id": 2047,
+        "parameter": "pm10",
+        "unit": "µg/m³"
+    },
+    {
+        "location_id": 1142,
+        "location": "Howard County Near R",
+        "sensor_id": 2050,
+        "parameter": "pm25",
+        "unit": "µg/m³"
+    }
+]
