@@ -45,3 +45,6 @@ build/
 
 ### Scala ###
 .bsp/
+# Python virtual environment
+python/venv/
+.idea/
