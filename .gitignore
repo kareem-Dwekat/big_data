@@ -48,3 +48,14 @@ build/
 # Python virtual environment
 python/venv/
 .idea/
+
+# Local Kafka, Python, logs, and Spark checkpoints
+.tools/
+.local/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.log
