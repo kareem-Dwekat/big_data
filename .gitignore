@@ -59,3 +59,8 @@ __pycache__/
 .env.*
 !.env.example
 *.log
+
+# New runtime output stays local. Already-tracked team artifacts remain tracked.
+/checkpoints/
+/models/
+/data/*.tmp
