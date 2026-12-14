@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(PROJECT_ROOT / '.env', override=False)
 BOOTSTRAP_SERVERS = os.getenv('KAFKA_BOOTSTRAP_SERVERS', '127.0.0.1:9092')
-TOPIC = os.getenv('KAFKA_TOPIC', 'air_quality_raw')
+TOPIC = os.getenv('AIRSENSE_KAFKA_TOPIC', 'air_quality_raw')  # Legacy schema stays separate from WeatherSense.
 DEFAULT_DATASET = PROJECT_ROOT / 'python' / 'air_quality_measurements.json'
 REQUIRED_FIELDS = ('location_id', 'location', 'sensor_id', 'parameter', 'value', 'unit', 'timestamp')
 RUN_HEADER = 'airsense-run-id'
